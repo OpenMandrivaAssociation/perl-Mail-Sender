@@ -3,11 +3,11 @@
 Summary:	Module for sending mails with attachments through an SMTP server 
 Name:		perl-%{module}
 Version:	0.903
-Release:	3
+Release:	4
 License:	GPLv2
 Group:		Development/Perl
 Source0:	http://search.cpan.org/CPAN/authors/id/C/CA/CAPOEIRAB/Mail-Sender-%{version}.tar.gz
-Url:		https://search.cpan.org/dist/%{module}/
+Url:		https://metacpan.org/dist/Mail-Sender
 BuildArch:	noarch
 BuildRequires:	make
 BuildRequires:	perl-devel
